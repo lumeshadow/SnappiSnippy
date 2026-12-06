@@ -185,13 +185,22 @@ public sealed class SettingsWindow : Window
         {
             Orientation = Orientation.Horizontal,
             HorizontalAlignment = HorizontalAlignment.Right,
-            Margin = new Thickness(18, 10, 18, 16),
             Children = { save, cancel },
         };
+        var footer = new Grid { Margin = new Thickness(18, 10, 18, 16) };
+        footer.Children.Add(new TextBlock
+        {
+            Text = $"{AppInfo.Name} v{AppInfo.Version}",
+            Opacity = 0.6,
+            FontSize = 12,
+            VerticalAlignment = VerticalAlignment.Center,
+            HorizontalAlignment = HorizontalAlignment.Left,
+        });
+        footer.Children.Add(buttons);
 
         var root = new DockPanel();
-        DockPanel.SetDock(buttons, Dock.Bottom);
-        root.Children.Add(buttons);
+        DockPanel.SetDock(footer, Dock.Bottom);
+        root.Children.Add(footer);
         root.Children.Add(new ScrollViewer { VerticalScrollBarVisibility = ScrollBarVisibility.Auto, Content = panel });
         Content = root;
 

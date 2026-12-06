@@ -48,6 +48,17 @@ Stored in `%AppData%\SnappiSnippy\`: `settings.json` and `error.log`.
 - DRM-protected video may record as black. That is a Windows limitation.
 - `tools/make-icons.ps1` regenerates the app icons.
 
+## Versions
+
+Releases are numbered with [semantic versioning](https://semver.org) and listed in [CHANGELOG.md](CHANGELOG.md).
+The version is shown in Settings and in the tray icon's tooltip. To change it, edit `<Version>` in
+`src/SnappiSnippy/SnappiSnippy.csproj`.
+
+## Contributing
+
+You are welcome to fork this project and change it for your own use. It is shared as-is, and I am not
+accepting pull requests or monitoring issues.
+
 ## Developer switches
 
 For testing only: `--dev` (isolated copy: no single-instance check, hotkey or startup entry),

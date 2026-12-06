@@ -477,7 +477,7 @@ public partial class App : Application
 
         _tray = new TaskbarIcon
         {
-            ToolTipText = "SnappiSnippy",
+            ToolTipText = $"{AppInfo.Name} v{AppInfo.Version}",
             Icon = _normalIcon = LoadTrayIcon("app.ico"),
             ContextMenu = menu,
         };
@@ -496,7 +496,7 @@ public partial class App : Application
     {
         if (_tray is null) return;
         _tray.Icon = recording ? (_recordingIcon ??= LoadTrayIcon("recording.ico")) : _normalIcon;
-        _tray.ToolTipText = recording ? "SnappiSnippy - recording" : "SnappiSnippy";
+        _tray.ToolTipText = recording ? $"{AppInfo.Name} - recording" : $"{AppInfo.Name} v{AppInfo.Version}";
     }
 
     private static MenuItem MenuItem(string header, Action onClick)
