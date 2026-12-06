@@ -48,6 +48,18 @@ Stored in `%AppData%\SnappiSnippy\`: `settings.json` and `error.log`.
 - DRM-protected video may record as black. That is a Windows limitation.
 - `tools/make-icons.ps1` regenerates the app icons.
 
+## Download
+
+Get the latest build from the [Releases](../../releases) page. There are two files:
+
+- `SnappiSnippy-<version>-win-x64.exe` - small (about 25 MB). Needs the
+  [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0) installed.
+- `SnappiSnippy-<version>-win-x64-standalone.exe` - larger, needs nothing installed.
+
+The app is not code-signed, so Windows SmartScreen may show "Windows protected your PC" the first time.
+Choose **More info** then **Run anyway**. Compare the file against `SHA256SUMS.txt` from the release if you
+want to check it downloaded intact.
+
 ## Versions
 
 Releases are numbered with [semantic versioning](https://semver.org) and listed in [CHANGELOG.md](CHANGELOG.md).
@@ -58,6 +70,10 @@ The version is shown in Settings and in the tray icon's tooltip. To change it, e
 
 You are welcome to fork this project and change it for your own use. It is shared as-is, and I am not
 accepting pull requests or monitoring issues.
+
+## License
+
+[MIT](LICENSE). Third-party components are listed in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
 ## Developer switches
 
